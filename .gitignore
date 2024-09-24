@@ -1,0 +1,89 @@
+# Java & Maven
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.log
+*.tmp
+.mvn/
+mvnw
+mvnw.cmd
+
+# Spring Boot
+HELP.md
+.apt_generated
+.factorypath
+.springBeans
+.sts4-cache
+
+# IDE
+.idea/
+*.iws
+*.iml
+*.ipr
+.vscode/
+.classpath
+.project
+.settings/
+*.swp
+*.swo
+*~
+
+# Node & React
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+/.pnp
+.pnp.js
+
+# Testing
+/coverage
+.nyc_output
+
+# Production
+/build
+/dist
+
+# Misc
+.DS_Store
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.pem
+
+# Debug
+npm-debug.log*
+yarn-debug.log*
+lerna-debug.log*
+
+# Next.js
+.next/
+out/
+
+# Vercel
+.vercel
+
+# Logs
+logs
+*.log
+
+# OS
+Thumbs.db
+
+# Database
+*.sql
+*.sqlite
+*.db
+
+# Sensitive data
+application-local.properties
+application-dev.properties
+*.key
+*.p12
+*.jks
+
